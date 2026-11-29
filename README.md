@@ -6,7 +6,7 @@ A web-based stock management system developed for managing garment materials eff
 
 - Administrator
 - Store Manager
-- Production Officer
+- Production Manager
 
 ## Main Features
 
@@ -60,8 +60,7 @@ A web-based stock management system developed for managing garment materials eff
 - MySQL
 
 ### Additional Technologies
-- JWT Authentication
+-Database-backed session authentication
 - Nodemailer
 - Chart.js
-- OpenRouter API
-
+- Gemini API
