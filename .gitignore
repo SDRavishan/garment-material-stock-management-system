@@ -8,15 +8,17 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Dependencies
-node_modules
+node_modules/
 
 # Build files
-dist
+dist/
 dist-ssr
 
 # Environment variables
 .env
 .env.local
+.env.*
+!.env.example
 
 *.local
 
